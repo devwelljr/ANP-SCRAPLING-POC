@@ -17,3 +17,8 @@ pip install -r requirements.txt
 python -m playwright install chromium
 # optional: only if your APT sources are healthy
 scrapling install
+
+## Refs
+https://github.com/devwelljr/ANP-SCRAPLING-POC
+
+https://atosoficiais.com.br/anp
